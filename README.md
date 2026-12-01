@@ -260,6 +260,7 @@ int main() {
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kishanyadav5436/JAVA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kishanyadav5436/JAVA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0973-k-closest-points-to-origin](https://github.com/kishanyadav5436/JAVA/tree/master/0973-k-closest-points-to-origin) |
+| [1201-ugly-number-iii](https://github.com/kishanyadav5436/JAVA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kishanyadav5436/JAVA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kishanyadav5436/JAVA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3360-stone-removal-game](https://github.com/kishanyadav5436/JAVA/tree/master/3360-stone-removal-game) |
@@ -278,6 +279,7 @@ int main() {
 | [0350-intersection-of-two-arrays-ii](https://github.com/kishanyadav5436/JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/kishanyadav5436/JAVA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0704-binary-search](https://github.com/kishanyadav5436/JAVA/tree/master/0704-binary-search) |
+| [1201-ugly-number-iii](https://github.com/kishanyadav5436/JAVA/tree/master/1201-ugly-number-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kishanyadav5436/JAVA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kishanyadav5436/JAVA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3934-smallest-unique-subarray](https://github.com/kishanyadav5436/JAVA/tree/master/3934-smallest-unique-subarray) |
@@ -650,6 +652,7 @@ int main() {
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/kishanyadav5436/JAVA/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kishanyadav5436/JAVA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -666,6 +669,7 @@ int main() {
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/kishanyadav5436/JAVA/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kishanyadav5436/JAVA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -679,4 +683,20 @@ int main() {
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/kishanyadav5436/JAVA/tree/master/3360-stone-removal-game) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kishanyadav5436/JAVA/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kishanyadav5436/JAVA/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kishanyadav5436/JAVA/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kishanyadav5436/JAVA/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
