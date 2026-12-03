@@ -323,6 +323,7 @@ int main() {
 | [0543-diameter-of-binary-tree](https://github.com/kishanyadav5436/JAVA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/kishanyadav5436/JAVA/tree/master/0572-subtree-of-another-tree) |
 | [0695-max-area-of-island](https://github.com/kishanyadav5436/JAVA/tree/master/0695-max-area-of-island) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kishanyadav5436/JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/kishanyadav5436/JAVA/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kishanyadav5436/JAVA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/kishanyadav5436/JAVA/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -553,6 +554,7 @@ int main() {
 | [0301-remove-invalid-parentheses](https://github.com/kishanyadav5436/JAVA/tree/master/0301-remove-invalid-parentheses) |
 | [0695-max-area-of-island](https://github.com/kishanyadav5436/JAVA/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/kishanyadav5436/JAVA/tree/master/0994-rotting-oranges) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kishanyadav5436/JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/kishanyadav5436/JAVA/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kishanyadav5436/JAVA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search Tree
@@ -623,6 +625,7 @@ int main() {
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/kishanyadav5436/JAVA/tree/master/0133-clone-graph) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kishanyadav5436/JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/kishanyadav5436/JAVA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Backtracking
 |  |
@@ -699,4 +702,12 @@ int main() {
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kishanyadav5436/JAVA/tree/master/1201-ugly-number-iii) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kishanyadav5436/JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kishanyadav5436/JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
