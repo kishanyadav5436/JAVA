@@ -299,6 +299,7 @@ int main() {
 | [1021-remove-outermost-parentheses](https://github.com/kishanyadav5436/JAVA/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/kishanyadav5436/JAVA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/kishanyadav5436/JAVA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kishanyadav5436/JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -411,6 +412,7 @@ int main() {
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kishanyadav5436/JAVA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/kishanyadav5436/JAVA/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/kishanyadav5436/JAVA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kishanyadav5436/JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/kishanyadav5436/JAVA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kishanyadav5436/JAVA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/kishanyadav5436/JAVA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -688,6 +690,7 @@ int main() {
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/kishanyadav5436/JAVA/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kishanyadav5436/JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Least Common Multiple
 |  |
 | ------- |
