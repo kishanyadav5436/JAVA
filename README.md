@@ -138,6 +138,7 @@ int main() {
 | [1352-product-of-the-last-k-numbers](https://github.com/kishanyadav5436/JAVA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kishanyadav5436/JAVA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kishanyadav5436/JAVA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/kishanyadav5436/JAVA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kishanyadav5436/JAVA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/kishanyadav5436/JAVA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/kishanyadav5436/JAVA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -326,6 +327,7 @@ int main() {
 | [0695-max-area-of-island](https://github.com/kishanyadav5436/JAVA/tree/master/0695-max-area-of-island) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kishanyadav5436/JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/kishanyadav5436/JAVA/tree/master/1254-number-of-closed-islands) |
+| [2097-valid-arrangement-of-pairs](https://github.com/kishanyadav5436/JAVA/tree/master/2097-valid-arrangement-of-pairs) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kishanyadav5436/JAVA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/kishanyadav5436/JAVA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Design
@@ -630,6 +632,7 @@ int main() {
 | ------- |
 | [0133-clone-graph](https://github.com/kishanyadav5436/JAVA/tree/master/0133-clone-graph) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kishanyadav5436/JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/kishanyadav5436/JAVA/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/kishanyadav5436/JAVA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Backtracking
 |  |
@@ -715,4 +718,16 @@ int main() {
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kishanyadav5436/JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kishanyadav5436/JAVA/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kishanyadav5436/JAVA/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kishanyadav5436/JAVA/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
